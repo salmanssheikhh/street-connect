@@ -1,0 +1,129 @@
+[
+  {
+    "id": "17695a6d-d603-4583-ada3-a7aaeef4388b",
+    "vendorName": "abcd",
+    "name": "kabab",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "c590cd9a-2dd1-472d-99b9-8851b6b1e8fd",
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "4dc9886a-0aeb-4150-81f7-e29ad01c90b1",
+        "item": "Samosa",
+        "price": 25,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "680acfd1-94d9-4297-90d3-e5136ee7b3fd",
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": null,
+        "isVeg": false,
+        "available": true
+      }
+    ],
+    "earnings": 0,
+    "totalOrders": 0,
+    "todayEarnings": 0,
+    "todayOrders": 0,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-08T21:44:50.004Z"
+  },
+  {
+    "id": "fc0a8fe9-6e11-45f0-9951-1222bf78d4ef",
+    "vendorName": "thala",
+    "name": "kfc",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "198866b9-49d5-45f0-8db7-a96039f2325d",
+        "item": "Masala Chai",
+        "price": 15,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "844d7377-ff74-4a41-b857-1d40d5a3164d",
+        "item": "Samosa",
+        "price": 25,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      },
+      {
+        "id": "a57dea68-d326-42a2-906a-b89b418a313d",
+        "item": "Chicken Sandwich",
+        "price": 80,
+        "qty": null,
+        "isVeg": false,
+        "available": true
+      },
+      {
+        "id": "2ff3e1c0-6da3-4498-8ce3-88a9a0ada047",
+        "item": "kabab",
+        "price": 120,
+        "qty": 6,
+        "isVeg": false,
+        "available": true
+      }
+    ],
+    "earnings": 685,
+    "totalOrders": 3,
+    "todayEarnings": 685,
+    "todayOrders": 3,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-08T22:15:20.197Z"
+  },
+  {
+    "id": "f22a93eb-8fd7-46f9-a840-ec626ffbebf6",
+    "vendorName": "thala",
+    "name": "kfc",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [],
+    "earnings": 0,
+    "totalOrders": 0,
+    "todayEarnings": 0,
+    "todayOrders": 0,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-09T00:27:20.138Z"
+  },
+  {
+    "id": "34081071-98be-4994-bcc4-df898db7daaa",
+    "vendorName": "thala",
+    "name": "bihari ke bade momo",
+    "category": "Street Food",
+    "location": "hsr",
+    "menu": [
+      {
+        "id": "a0d76463-24f7-4ad6-a921-8ff5a01c72ff",
+        "item": "kjwdguw",
+        "price": 456,
+        "qty": null,
+        "isVeg": true,
+        "available": true
+      }
+    ],
+    "earnings": 2741,
+    "totalOrders": 1,
+    "todayEarnings": 2741,
+    "todayOrders": 1,
+    "rating": "4.5",
+    "status": "Online",
+    "createdAt": "2026-04-09T00:54:48.637Z"
+  }
+]
